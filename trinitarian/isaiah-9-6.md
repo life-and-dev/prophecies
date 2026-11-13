@@ -15,13 +15,13 @@ Isaiah 9:6 must be read within the broader narrative of Isaiah chapters 8-9, whi
 
 The very next verse provides crucial context:
 
-> "Of the increase of his government and of peace there will be no end, **on the throne of David and over his kingdom**, to establish it and to uphold it with justice and with righteousness from this time forth and forevermore." — Isaiah 9:7 (ESV)
+> "Of the increase of **his government** and of peace there will be no end, **on the throne of David and over his kingdom**, to establish it and to uphold it with justice and with righteousness from this time forth and forevermore." — Isaiah 9:7 (ESV)
 
-This verse clarifies that the child will sit "on the throne of David and over his kingdom". This is a throne reserved for human descendants of King David. God, being eternal and sovereign over all creation, has no need to occupy David's earthly throne. The explicit reference to David's throne strongly suggests Isaiah is describing a human Davidic king, not God incarnate. This contextual detail is frequently overlooked but provides significant evidence that the prophecy originally referred to a righteous human ruler in David's line (such as King Hezekiah), rather than a declaration of divine incarnation.
+This verse clarifies that [the child already has a government](https://youtu.be/35fm5-KFVmU?si=Af1le0VQpDiRp-3E) and sits "on the throne of David and over his kingdom". This is a throne reserved for human descendants of King David. God, being eternal and sovereign over all creation, has no need to occupy David's earthly throne. The explicit reference to David's throne strongly suggests Isaiah is describing a human Davidic king, not God incarnate. This contextual detail is frequently overlooked but provides significant evidence that the prophecy originally referred to a righteous human ruler in David's line (such as King Hezekiah), rather than a declaration of divine incarnation.
 
-**Counter-Argument**: In 451 AD, the [Council of Chalcedon](https://church.ofgod.info/evolution/451-chalcedon) developed the doctrine of Christ's dual nature (fully God and fully human) to address this issue. However, this theological concept was not present in Isaiah's 8th-century BC context and would have been incomprehensible to his original audience.
+**Counter-Argument**: In 451 AD, the [Council of Chalcedon](https://church.ofgod.info/evolution/451-chalcedon) developed the doctrine of Christ's [dual nature (fully God and fully human)](https://son.ofgod.info/trinity/dual-nature) to address this issue. However, this theological concept was not present in Isaiah's 8th-century BC context and would have been incomprehensible to his original audience.
 
-[Sean Finnegan](https://youtu.be/mtJxn39zPVM?si=7cPe98y2YAOYsdsy) argues that the Masoretic Text version   of Isaiah 9:6 was written in the past tense, not future tense as commonly translated. This implies the event had already occurred, which aligns with the historical fulfillment in King Hezekiah's reign, although he admits that often prophecies are written in past tense to describe future events.
+[Sean Finnegan](https://youtu.be/mtJxn39zPVM?si=7cPe98y2YAOYsdsy) argues that the Masoretic Text version of Isaiah 9:6 was written in the **past tense**, not future tense as commonly translated. This implies the event had already occurred, which aligns with the historical fulfillment in King Hezekiah's reign, although he admits that often prophecies are written in past tense to describe future events.
 
 ## Alternative Bible Translations
 
@@ -61,7 +61,7 @@ The transliteration meanings are:
 
 - Pele = Wonderful/Miracle
 - Joez = Counselor/Adviser (in this context more likely military advisor)
-- El = God, Gibbor = warrior, El-Gibbor = literally "god warrior", but commonly translated as "Mighty God"
+- El = God, Gibbor = warrior, El-Gibbor = literally "god warrior", but commonly translated as "Mighty God".
 - Abi-Ad = Everlasting Father
 - Sar-Shalom = Prince of Peace
 
@@ -79,11 +79,11 @@ The transliteration meanings are:
 
 ## Aramaic Witnesses
 
-The English [*Aramaic Bible in Plain English*](https://biblehub.com/hpbt/isaiah/9.htm), Bauscher's Peshitta translation, says "God, the Mighty Man of Eternity." The English *Targum Jonathan* rendering says "the mighty God who liveth to eternity — the Messiah," [preserved in the Sefaria text](https://www.sefaria.org/api/texts/Targum_Jonathan_on_Isaiah.9.6?lang=bi). Neither English rendering uses **Everlasting Father**. Targum Jonathan's original Aramaic text also has no אב or אבי in this verse. By contrast, the Hebrew text preserves אֲבִי־עַד (*Avi-ad*), commonly rendered **Everlasting Father** ([Hebrew text](https://mechon-mamre.org/p/pt/pt1009.htm)).
+The English [*Aramaic Bible in Plain English*](https://biblehub.com/hpbt/isaiah/9.htm), Bauscher's Peshitta translation, says "God, the Mighty Man of Eternity." The English *Targum Jonathan* rendering says "the mighty God who liveth to eternity — the Messiah," [preserved in the Sefaria text](https://www.sefaria.org/api/texts/Targum_Jonathan_on_Isaiah.9.6?lang=bi). **Neither English rendering uses *Everlasting Father***. Targum Jonathan's original Aramaic text also has no אב or אבי in this verse. By contrast, the Hebrew text preserves אֲבִי־עַד (*Avi-ad*), commonly rendered *Everlasting Father* ([Hebrew text](https://mechon-mamre.org/p/pt/pt1009.htm)).
 
 The Aramaic Bible in Plain English wording is identified as Bauscher's modern *Peshitta Holy Bible Translated*. It omits “Father” in English.
 
-The Peshitta is an ancient Syriac translation. Its earliest Old Testament portions probably date to the first or second century CE and were translated from Hebrew or Aramaic ([Britannica](https://www.britannica.com/topic/Peshitta)). Targum Jonathan is a Jewish interpretive paraphrase of the Prophets that was revised, and its date remains uncertain ([Jewish Encyclopedia](https://www.jewishencyclopedia.com/articles/14248-targum#anchor10)). Both are meaningful witnesses to ancient translation and interpretation.
+The Peshitta is an ancient Syriac translation. Its earliest Old Testament portions probably date to the first or second century CE and were translated from Hebrew or Aramaic ([Britannica](https://www.britannica.com/topic/Peshitta)) even older than the Masoretic text. Targum Jonathan is a Jewish interpretive paraphrase of the Prophets that was revised, and its date remains uncertain ([Jewish Encyclopedia](https://www.jewishencyclopedia.com/articles/14248-targum#anchor10)). Both are meaningful witnesses to ancient translation and interpretation.
 
 ## Textual Variants
 
@@ -133,7 +133,7 @@ In this interpretive framework, **אֲבִיעַד** (*Avi-ad*, "Everlasting Fat
 
 Another possibility is:
 
-> In the culture of the Bible, anyone who began anything or was very important to something was called its "father." For example, because Jabal was the first one to live in a tent and raise livestock, the Bible says, "he was the father of those who live in tents and raise livestock" (Genesis 4:20). Furthermore, because Jubal was the first inventor of musical instruments, he is called, "the father of all who play the harp and flute" (Genesis 4:21).
+> In the culture of the Bible, **anyone who began anything or was very important to something was called its "father."** For example, because Jabal was the first one to live in a tent and raise livestock, the Bible says, "he was the father of those who live in tents and raise livestock" (Genesis 4:20). Furthermore, because Jubal was the first inventor of musical instruments, he is called, "the father of all who play the harp and flute" (Genesis 4:21).
 >
 > Scripture is not using "father" in the sense of literal father or ancestor in these verses, because both these men were descendants of Cain, and all their descendants died in the Flood. "Father" was being used in the cultural understanding of either one who was the first to do something or someone who was important in some way. Because the Messiah will be the one to establish the age to come, raise the dead into it, and rule over it, he is called "the father of the coming age."
 >
@@ -147,21 +147,17 @@ Traditional Christian interpretation sees Isaiah 9:6 as clear prophecy of Jesus 
 
 Classical Trinitarian doctrine teaches that the one God exists as three distinct persons: the Father, the Son, and the Holy Spirit. The Father is not the Son, and the Son is not the Father. This distinction is central to the doctrine, not a minor difference in title or function.
 
-On a plain Christian-English application of Isaiah 9:6 to Jesus, however, the child and Son is called **Everlasting Father**. If “Father” here means the first Trinitarian person, the Son is identified with the Father. That conflicts with the claim that they are distinct persons. A son also cannot literally be his own father. The incarnation and the doctrine of two natures do not resolve this question of personal identity: one Son-person with both divine and human natures does not become the Father-person or his own parent.
+On a plain Christian-English application of Isaiah 9:6 to Jesus, however, the child and Son is called **Everlasting Father**. If “Father” here means the first Trinitarian person, the Son is identified with the Father. This too **refutes [the Trinity](https://son.ofgod.info/trinity)** because the Trinitarians belief the that Father and the Son are different persons.
+
+Those who say the Father is the Son, are [Modalists](https://son.ofgod.info/modalism), a view Trinitarian Christians view as heresy.
+
+Those who claim that we need to **understand Isaiah in the light of a "mystery" (special pleading)** need to find different words to describe this philosophy. In Hebrew, Greek, English, or any other human language, **a father cannot be his own son**. If Isaiah intended to communicate the philosophy of Trinitarians, he should have used different words to describe the relationship between the Father or the Son.
+
+The incarnation and [the doctrine of two natures](https://son.ofgod.info/dual-nature) also do not resolve this paradox. The Council of Chalcedon never called the Son's divine nature "the Father".
 
 Trinitarians usually answer that **Everlasting Father** is a functional or royal title, not a statement that Jesus is the Father-person. On this reading, it describes the child as a fatherly ruler, protector, or the source and founder of the coming age. Isaiah uses “father” in a governmental setting:
 
 > "And he shall be a **father** to the inhabitants of Jerusalem and to the house of Judah." — Isaiah 22:21 (ESV)
-
-That functional reading can make Isaiah 9:6 compatible with the Trinity because it qualifies the ordinary personal sense of “father.” It does not, however, prove that Isaiah taught the later doctrine of the Trinity, and it does not answer a reading that takes the title as a literal personal identity. It also creates an interpretive asymmetry: Trinitarians often use **Mighty God** as a divine, ontological title while reading **Everlasting Father** as a role. The context must establish that distinction; it cannot simply be assumed to preserve Trinitarian personhood.
-
-#### Divine Titles Transcending Humanity
-
-The compound titles, particularly "Mighty God" (*El Gibbor*) and "Everlasting Father" (*Avi-ad*), are understood as unprecedented designations that transcend hyperbolic court language for human kings. Christians argue that **Mighty God** can only truly apply to deity. To maintain the Father/Son distinction, many read **Everlasting Father** as a royal or functional title rather than as identification with the Father-person.
-
-Significantly, the same title "Mighty God" (*El Gibbor*) appears in Isaiah 10:21 referring to the Father: "A remnant will return, the remnant of Jacob, to the **Mighty God**." If Isaiah uses this exact title for the Father elsewhere, its application to the child in 9:6 suggests divine identity. Some Christians understand "Everlasting Father" (*Avi-ad*) as eternal source of existence and sustainer of life, a role reserved exclusively for God. Others understand it as fatherly rule over the age to come, precisely to avoid identifying Jesus with the Father-person.
-
-However, some considerations complicate this interpretation. The term "el" appears for non-divine figures throughout Scripture—Moses is called "elohim" to Pharaoh (Exodus 7:1), and judges are termed "elohim" (Psalm 82:6)—suggesting the title may denote God-empowered authority rather than ontological deity. Similarly, "Father of the Coming Age" (*Avi-ad*) parallels Genesis 4:20-21, where Jabal is "father of tent-dwellers" and Jubal "father of musicians" without literal parentage—indicating "father" means "founder" or "inaugurator." Ancient Near Eastern throne names often incorporated divine elements to honor God's presence through the king. These titles may describe what God accomplishes *through* the Messiah rather than the Messiah's essential nature.
 
 #### Two-Stage Fulfillment and the Throne of David
 
@@ -172,13 +168,24 @@ Many Christians adopt a two-stage fulfillment framework:
 
 This framework addresses why the world still experiences conflict despite Jesus's first coming. The endless peace promised in Isaiah 9:7 awaits complete fulfillment at Christ's return.
 
-However, Isaiah 9:7 explicitly states the child will sit "on the throne of David and over his kingdom"—a throne reserved for human Davidic descendants. Since God is sovereign over all creation, the text's explicit limitation to David's earthly throne raises questions about whether Isaiah envisioned God incarnate or a human king empowered by God. The phrase "a child is born" uses straightforward birth language without the incarnational framework later developed in Christian theology. Isaiah's 8th-century BC audience had no Trinitarian conceptual framework, raising questions about whether later theological developments are being read back into the prophet's original intent.
+However, Isaiah 9:7 explicitly states the child will sit "on the throne of David and over his kingdom" which is a throne reserved for human Davidic descendants. Since God is sovereign over all creation, the text's explicit limitation to David's earthly throne raises questions about whether Isaiah envisioned God incarnate or a human king empowered by God. The phrase "a child is born" uses straightforward birth language without the incarnational framework later developed in Christian theology. Isaiah's 8th-century BC audience had no Trinitarian conceptual framework, raising questions about whether later theological developments are being read back into the prophet's original intent.
 
 The two-stage framework may explain why the promised peace is not yet complete, but it does not itself resolve the Father/Son personhood issue. That issue turns on whether **Everlasting Father** is read as personal identity or as a non-personal royal function.
 
 ## Theophoric Name Explanation
 
-[Sean Finnegan](https://youtu.be/mtJxn39zPVM?si=7cPe98y2YAOYsdsy) explains that this is a Theophoric Name. This means it is a name that contains a meaning like Isaiah means "Yah (is) salvation", Hezekiah means "Yah (is) my strength", Immanuel means "God (is) with us", Elijah means "Yah (is) my God". All these names refers to God, not the child. For example, Isaiah's parent did not think their child would be the god of salvation.
+[Sean Finnegan](https://youtu.be/mtJxn39zPVM?si=7cPe98y2YAOYsdsy) explains that this is a Theophoric Name. This means it is a name that contains a meaning like:
+
+- Elijah means "Yah (is) my God"
+- Hezekiah means "Yah (is) my strength"
+- Isaiah means "Yah (is) salvation"
+- Immanuel means "God (is) with us"
+- Jeremiah means "Yah exalts"
+- Joel means "Yah is God"
+- Micah means "Who is like Yah?"
+- Michael means "Who is like God?"
+
+All these names refers to God, not the child. For example, Isaiah's parent did not think their child would be the god of salvation.
 
 > Semitic names often consist of sentences that describe God ... These names do not describe that person who hold them but the God whom the parents worship. Similarly, the name given to the child in this v. does not describe that child or attribute divinity to him, but describes God's actions. — The Jewish Study Bible, ed. Adele Berlin and Marc Zvi Brettler, 2nd ed. (New York: Oxford University Press, 2014), 784
 

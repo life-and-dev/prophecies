@@ -17,7 +17,7 @@ Later verses say that “the saints of the Most High shall receive [the kingdom]
 
 ## Jesus and the Son of Man
 
-Jesus used the title ["Son of Man"](https://son.ofgod.info/son-of-man) for himself. At his trial, he said:
+Jesus used the title ["Son of Man"](https://son.ofgod.info/titles/son-of-man) for himself. At his trial, he said:
 
 > And Jesus said, “I am, and **you will see the Son of Man seated at the right hand of Power, and coming with the clouds of heaven**.” — Mark 14:62 (ESV)
 

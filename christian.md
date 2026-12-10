@@ -30,7 +30,6 @@ These propehcies prove that Jesus was the promised Christ (Messiah). Jews either
 | Hosea 6:2          | [Christ will be resurrected on the third day](christian/hosea-6-2.md)                                | Matthew 28:1-6; 1 Corinthians 15:4                                 |
 | Hosea 11:1         | [Out of Egypt *(Jesus' family?)*](christian/hosea-11-1.md)                                           | Matthew 2:13-15                                                    |
 | Zechariah 11:12-13 | [Thirty pieces of silver and the potter](christian/zechariah-11-12.md)                               | Matthew 27:3-10                                                    |
-| Zechariah 12:10    | [They will look on him whom they have pierced](christian/zechariah-12-10.md)                         | John 19:34-37                                                      |
 | Zechariah 13:7     | [Shepherd struck, sheep scattered](christian/zechariah-13-7.md)                                      | Matthew 26:31,56; Mark 14:27, 50                                   |
 | Malachi 3 :1-4     | [Messenger of the covenant (John the Baptist and Jesus?)](christian/malachi-3-1.md)                  | Matthew 11:10-14; Mark 1:2-3; Luke 1:16-17, 7:27; John 1:23-24     |
 

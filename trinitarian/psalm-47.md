@@ -16,7 +16,7 @@ keywords: Psalm 47:5-9, God has gone up, highly exalted, King over all earth, LO
 > He will choose our inheritance for us,  
 > The excellence of Jacob whom He loves.  
 > Selah
-> 
+>
 > **God has gone up with a shout**,  
 > The LORD **with the sound of a trumpet**.  
 > Sing praises to God, sing praises!  
@@ -28,8 +28,8 @@ keywords: Psalm 47:5-9, God has gone up, highly exalted, King over all earth, LO
 > The princes of the people have gathered together,  
 > The people of the God of Abraham.  
 > For the shields of the earth belong to God;  
-> He is **greatly *exalted***. 
-> 
+> He is **greatly *exalted***.
+>
 > — Psalms 47:1-9 (NKJV)
 
 ## Fulfillment
@@ -66,12 +66,13 @@ The psalm calls "all peoples" to "clap your hands" and "shout to God with loud s
 
 #### "God Has Gone Up" Parallels the Ark's Procession
 
-Verse 5 states "God has gone up with a shout, the LORD with the sound of a trumpet." This phrasing is linguistically identical to **2 Samuel 6:15**, which describes the procession of the Ark of the Covenant: *"So David and all the house of Israel brought up the ark of the LORD with shouting and with the sound of the trumpet."* 
+Verse 5 states "God has gone up with a shout, the LORD with the sound of a trumpet." This phrasing is linguistically identical to **2 Samuel 6:15**, which describes the procession of the Ark of the Covenant: *"So David and all the house of Israel brought up the ark of the LORD with shouting and with the sound of the trumpet."*
 
 To a Hebrew reader, this clearly refers to:
-   - The Ark of the Covenant (God's throne) ascending Mount Zion to the Temple
-   - The liturgical reenactment of this event in worship
-   - God "taking His seat" symbolically through the presence of the Ark
+
+- The Ark of the Covenant (God's throne) ascending Mount Zion to the Temple
+- The liturgical reenactment of this event in worship
+- God "taking His seat" symbolically through the presence of the Ark
 
 This is concrete temple liturgy, not a prophecy of a human-divine figure floating into the sky.
 
@@ -86,17 +87,18 @@ A Jewish audience reading "the LORD Most High" being "highly exalted" would not 
 #### No Messianic Indicators
 
 The psalm contains no reference to:
-   - A coming anointed one (*mashiach*)
-   - A Davidic king
-   - Future salvation or redemption
-   - Suffering and vindication
+
+- A coming anointed one (*mashiach*)
+- A Davidic king
+- Future salvation or redemption
+- Suffering and vindication
 
 It simply celebrates YHWH's present sovereignty over all nations.
 
 ## Conclusion
 
-Psalm 47 is a liturgical hymn celebrating YHWH as King over all the earth, calling all peoples to praise God for His sovereignty. 
+Psalm 47 is a liturgical hymn celebrating YHWH as King over all the earth, calling all peoples to praise God for His sovereignty.
 
-In monotheistic Jewish understanding, this is about the one indivisible God being recognized by the world, not one divine person exalting another. The psalm celebrates historical victories God gave Israel ("He subdued peoples under us") in past tense. The entire context is corporate worship celebrating God's present ongoing reign. No Old Testament author identifies this as messianic prophecy. 
+In monotheistic Jewish understanding, this is about the one indivisible God being recognized by the world, not one divine person exalting another. The psalm celebrates historical victories God gave Israel ("He subdued peoples under us") in past tense. The entire context is corporate worship celebrating God's present ongoing reign. No Old Testament author identifies this as messianic prophecy.
 
 Applying this to Jesus' ascension requires reading trinitarian theology into a text written for monotheistic worship of the one God (YHWH).

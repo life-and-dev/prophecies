@@ -20,9 +20,9 @@ Isaiah predicted the servant would face widespread rejection and deep sorrow.
 The New Testament documents the comprehensive rejection Jesus faced, which Christians see as a direct fulfillment of Isaiah's prophecy. This view is supported by several key events in Jesus's life:
 
 *   **By Leaders:** The Sanhedrin and religious authorities rejected his claims and sought his death.
-*   **By His People:** As the Gospel of John states, "He came to his own, and his own people did not receive him" (John 1:11, ESV). When given the choice, the crowd chose to release Barabbas instead of him.
-*   **By Disciples:** In his final hours, Judas betrayed him, Peter denied him, and "all the disciples left him and fled" (Matthew 26:56, ESV).
-*   **By Family:** Early in his ministry, "not even his brothers believed in him" (John 7:5, ESV).
+*   **By His People:** As the Gospel of John states, "He came to his own, and his own people did not receive him" (John 1:11). When given the choice, the crowd chose to release Barabbas instead of him.
+*   **By Disciples:** In his final hours, Judas betrayed him, Peter denied him, and "all the disciples left him and fled" (Matthew 26:56).
+*   **By Family:** Early in his ministry, "not even his brothers believed in him" (John 7:5).
 
 Jesus was truly a "man of sorrows," weeping over Jerusalem and agonizing in Gethsemane. The prophecy that people would view him as "stricken by God" was fulfilled when crowds mocked him on the cross, assuming his suffering was a sign of God's curse.
 

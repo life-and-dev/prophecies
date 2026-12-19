@@ -17,7 +17,7 @@ Psalm 40 is David's thanksgiving and plea for deliverance:
 >
 > **Be pleased, O LORD, to deliver me! O LORD, make haste to help me!** Let those be put to shame and disappointed altogether who seek to snatch away my life; let those be turned back and brought to dishonor who delight in my hurt!...
 >
-> As for me, **I am poor and needy**, but the Lord takes thought for me. You are my help and my deliverer; do not delay, O my God! — Psalm 40:1-17 (selected verses, ESV)
+> As for me, **I am poor and needy**, but the Lord takes thought for me. You are my help and my deliverer; do not delay, O my God! — Psalm 40:1-17 (selected verses)
 
 ### Apostles
 
@@ -28,6 +28,7 @@ The book of Hebrews applies this psalm to Jesus:
 > When he said above, "You have neither desired nor taken pleasure in sacrifices and offerings and burnt offerings and sin offerings" (these are offered according to the law), then he added, "Behold, I have come to do your will." He does away with the first in order to establish the second. — Hebrews 10:5-9 (ESV)
 
 Christians interpret this as:
+
 - **Prophetic of incarnation** - "A body you have prepared for me"
 - **Replacing sacrificial system** - Jesus came to fulfill God's will beyond mere sacrifices
 - **Written in the scroll** - Prophetic Scripture about the Messiah
@@ -68,6 +69,7 @@ The psalm is understood as Jesus speaking prophetically about his incarnation an
 ## Conclusion
 
 **Misunderstood context.** Psalm 40 is David's personal prayer expressing gratitude for past deliverance and pleading for continued help. The speaker:
+
 - Confesses personal iniquities
 - Asks God to hasten deliverance
 - Describes himself as poor and needy
@@ -76,6 +78,7 @@ The psalm is understood as Jesus speaking prophetically about his incarnation an
 None of these elements fit Jesus. The psalm teaches that God values obedient hearts over mere ritual—a theme throughout the Old Testament—not that the sacrificial system would be replaced by the Messiah.
 
 The Christian interpretation depends on:
+
 - Ignoring the confession of personal sin in verse 12
 - Overlooking that Jesus never asked God to hasten his suffering
 - Changing the Hebrew text ("open ear" to "body prepared") to support incarnation theology

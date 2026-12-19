@@ -52,12 +52,13 @@ Christians argue Matthew is using "typological fulfillment" or "prophetic patter
 The Greek word Matthew uses (πληρόω, *plēroō*) can mean "fulfill," but it can also mean "fill full" or "bring to full meaning." Matthew may be saying Jesus "fills full" the meaning of Israel's story, not that Hosea predicted a future event.
 
 Christians argue Jesus recapitulates Israel's story perfectly:
+
 - Israel was called out of Egypt → Jesus was called out of Egypt
 - Israel tested in wilderness 40 years → Jesus tested in wilderness 40 days
 - Israel failed the test → Jesus succeeded where Israel failed
 - Israel was God's corporate "son" → Jesus is God's ultimate "Son"
 
-Paul uses similar typology with Adam ("The first man Adam... the last Adam," 1 Corinthians 15:45, ESV). Jesus fulfills what Adam failed to do, though Genesis is not a prediction of Jesus.
+Paul uses similar typology with Adam ("The first man Adam... the last Adam," 1 Corinthians 15:45). Jesus fulfills what Adam failed to do, though Genesis is not a prediction of Jesus.
 
 #### Dual Referent (Corporate and Individual)
 
@@ -65,7 +66,7 @@ Some Christians argue "my son" has a dual referent. It refers to Israel corporat
 
 In ancient Near Eastern thought, the king embodied the nation. If Messiah is the true King of Israel, he represents Israel perfectly, so what is said of Israel can apply to him.
 
-While Hosea 11:1 looks backward historically, other parts of Hosea look forward to restoration (Hosea 3:4-5, 11:10-11, ESV). Christians argue Matthew sees Jesus as the one who brings that restoration by perfectly fulfilling Israel's calling.
+While Hosea 11:1 looks backward historically, other parts of Hosea look forward to restoration (Hosea 3:4-5, 11:10-11). Christians argue Matthew sees Jesus as the one who brings that restoration by perfectly fulfilling Israel's calling.
 
 #### Matthew's Inspired Hermeneutic
 

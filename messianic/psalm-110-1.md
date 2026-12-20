@@ -37,7 +37,7 @@ After His resurrection, Jesus ascended to this position of authority:
 
 After the many have received from God the Holy Spirit, Peter testified to the fulfillment of this prophecy:
 
-> “Men of Israel, hear these words: Jesus of Nazareth, [a man](https://son.ofgod.info/nature) attested to you by God with mighty works and wonders and signs that God did through him in your midst, as you yourselves know — this Jesus, delivered up according to the definite plan and foreknowledge of God: you crucified and killed by the hands of lawless men. God raised him up, loosing the pangs of death, because it was not possible for him to be held by it. 
+> “Men of Israel, hear these words: Jesus of Nazareth, [a man](https://son.ofgod.info) attested to you by God with mighty works and wonders and signs that God did through him in your midst, as you yourselves know — this Jesus, delivered up according to the definite plan and foreknowledge of God: you crucified and killed by the hands of lawless men. God raised him up, loosing the pangs of death, because it was not possible for him to be held by it. 
 > 
 > For David says concerning him, ‘I saw the Lord always before me, for he is at my right hand that I may not be shaken; therefore my heart was glad, and my tongue rejoiced; my flesh also will dwell in hope. For you will not abandon my soul to Hades, or let your Holy One see corruption. You have made known to me the paths of life; you will make me full of gladness with your presence.’
 >

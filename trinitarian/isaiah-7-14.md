@@ -19,7 +19,7 @@ Christians, particularly [Trinitarians](https://son.ofgod.info/trinity), interpr
 
 ### Unitarian View
 
-This view interpret the name as a **theophoric name**. A theophoric name is a name that includes a reference to God. The child’s name in that sense, as with Daniel (“God is my Judge”) and Elijah (“[The LORD](https://ofgod.info/names#lord) is my God”). Such names do not mean their bearers are God. Instead, the name serves as a sign to King Ahaz: God is with Judah and will support it against Syria and Ephraim. The child’s presence would remind Judah that God had not abandoned them during this crisis.
+This view interpret the name as a **theophoric name**. A theophoric name is a name that includes a reference to God. The child’s name in that sense, as with Daniel (“God is my Judge”) and Elijah (“[The LORD](https://ofgod.info/name#lord) is my God”). Such names do not mean their bearers are God. Instead, the name serves as a sign to King Ahaz: God is with Judah and will support it against Syria and Ephraim. The child’s presence would remind Judah that God had not abandoned them during this crisis.
 
 Likewise the name "Immanuel" translated as "God with us" means that God has not abandoned his people but is actively saving and redeeming them *by means of* his human Messiah, Jesus. The name affirms Jesus' life and ministry, God was perfectly represented and powerfully present, "reconciling the world to Himself" (2 Corinthians 5:18-19).
 

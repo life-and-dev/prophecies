@@ -13,14 +13,14 @@ Isaiah concluded his book with a sobering image of judgment for those who rebel 
 
 > Thus says the LORD:
 > 
-> "[Heavens *[The sky]*](https://eternal.family.net.za/bible/concepts/heaven) is My throne, and the earth is My footstool;    
+> "[Heavens *[The sky]*](https://word.ofgod.info/terms/heaven) is My throne, and the earth is My footstool;  
 > what is the house that you would build for Me, and what is the place of my rest?"
 > 
 > "[All these things My hand has made](https://eternal.family.net.za/creation), and so all these things came to be", declares the LORD.
 > 
 > But this is the one to whom I will look:
 > 
-> he who is [humble](https://eternal.family.net.za/life/humility) and contrite in spirit and trembles at [My word](https://son.ofgod.info/word).
+> he who is [humble](https://eternal.family.net.za/life/humility) and contrite in spirit and trembles at [My word](https://son.ofgod.info/titles/word).
 > 
 > “He who slaughters an ox is like one who kills a man;  
 > he who sacrifices a lamb, like one who breaks a dog's neck;  
@@ -101,7 +101,7 @@ Isaiah concluded his book with a sobering image of judgment for those who rebel 
 
 ### Christian View
 
-In the New Testament, Jesus uses the language of Isaiah to describe the reality of final judgment. He compares this with [Gehenna](https://word.ofgod.info/terms/gehenna), a term often translated as *["hell"](https://word.ofgod.info/terms/hell)* in English versions of the Bible.
+In the New Testament, Jesus uses the language of Isaiah to describe the reality of final judgment. He compares this with [Gehenna](https://word.ofgod.info/terms/hell/gehenna), a term often translated as *["hell"](https://word.ofgod.info/terms/hell)* in English versions of the Bible.
 
 > "And if your eye causes you to sin, tear it out. It is better for you to enter [the kingdom of God](https://kingdom.ofgod.info) with one eye than with two eyes to be thrown into hell, **'where their worm does not die and the fire is not quenched.'**" — Mark 9:47-48 (ESV)
 
@@ -113,7 +113,7 @@ For Christians, Jesus' use of Isaiah 66:24 confirms that the prophet's words wer
 
 In Jewish tradition, the interpretation of this verse is not uniform. [Some rabbinic sources](https://www.sefaria.org/Isaiah.66.24?with=Midrash%20ConnectionsList) see the verse as a literal description of the fate of the wicked in the physical world, whose unburied corpses are left to the elements after a great battle. 
 
-Other interpretations, like those found in the Aramaic translation of the Targum Jonathan, view it as a metaphor for the final judgment in [Gehenna](https://word.ofgod.info/terms/gehenna), where the wicked are punished until the righteous deem it sufficient. It is also a custom in some Jewish liturgical traditions to repeat the preceding verse (Isaiah 66:23) after reading 66:24, ending the reading on a note of universal worship rather than condemnation.
+Other interpretations, like those found in the Aramaic translation of the Targum Jonathan, view it as a metaphor for the final judgment in [Gehenna](https://word.ofgod.info/terms/hell/gehenna), where the wicked are punished until the righteous deem it sufficient. It is also a custom in some Jewish liturgical traditions to repeat the preceding verse (Isaiah 66:23) after reading 66:24, ending the reading on a note of universal worship rather than condemnation.
 
 ## Conclusion
 

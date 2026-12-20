@@ -15,7 +15,7 @@ keywords: Psalm 16:10, not abandoned, Sheol, corruption, grave, resurrection, Ac
 
 The apostle Peter preached at Pentecost, explicitly applying this psalm to Jesus' resurrection:
 
-> “Men of Israel, hear these words: Jesus of Nazareth, [a man](https://son.ofgod.info/nature) attested to you by God with mighty works and wonders and signs that God did through him in your midst, as you yourselves know — this Jesus, delivered up according to the definite plan and foreknowledge of God you crucified and killed by the hands of lawless men. God raised him up, loosing the pangs of death, because it was not possible for him to be held by it. For David says concerning him,
+> “Men of Israel, hear these words: Jesus of Nazareth, [a man](https://son.ofgod.info) attested to you by God with mighty works and wonders and signs that God did through him in your midst, as you yourselves know — this Jesus, delivered up according to the definite plan and foreknowledge of God you crucified and killed by the hands of lawless men. God raised him up, loosing the pangs of death, because it was not possible for him to be held by it. For David says concerning him,
 >
 >> ‘I saw the Lord always before me, for he is at my right hand that I may not be shaken; therefore my heart was glad, and my tongue rejoiced; my flesh also will dwell in hope. For you will not abandon my soul to Hades, or **let your Holy One see corruption**. You have made known to me the paths of life; you will make me full of gladness with your presence.’ — Psalm 16:8-11
 >
@@ -29,6 +29,7 @@ The apostle Peter preached at Pentecost, explicitly applying this psalm to Jesus
 > — Acts 2:22-36 (ESV)
 
 Peter argues that:
+
 - David died and his tomb remained (therefore couldn't be speaking of himself)
 - David spoke prophetically of the "Holy One's" resurrection
 - Jesus' body did not "see corruption" (decay)

@@ -19,7 +19,7 @@ The very next verse provides crucial context:
 
 This verse clarifies that [the child already has a government](https://youtu.be/35fm5-KFVmU?si=Af1le0VQpDiRp-3E) and sits "on the throne of David and over his kingdom". This is a throne reserved for human descendants of King David. God, being eternal and sovereign over all creation, has no need to occupy David's earthly throne. The explicit reference to David's throne strongly suggests Isaiah is describing a human Davidic king, not God incarnate. This contextual detail is frequently overlooked but provides significant evidence that the prophecy originally referred to a righteous human ruler in David's line (such as King Hezekiah), rather than a declaration of divine incarnation.
 
-**Counter-Argument**: In 451 AD, the [Council of Chalcedon](https://church.ofgod.info/evolution/451-chalcedon) developed the doctrine of Christ's [dual nature (fully God and fully human)](https://son.ofgod.info/trinity/dual-nature) to address this issue. However, this theological concept was not present in Isaiah's 8th-century BC context and would have been incomprehensible to his original audience.
+**Counter-Argument**: In 451 AD, the [Council of Chalcedon](https://church.ofgod.info/evolution/451-chalcedon) developed the doctrine of Christ's [dual nature (fully God and fully human)](https://son.ofgod.info/dual-nature) to address this issue. However, this theological concept was not present in Isaiah's 8th-century BC context and would have been incomprehensible to his original audience.
 
 [Sean Finnegan](https://youtu.be/mtJxn39zPVM?si=7cPe98y2YAOYsdsy) argues that the Masoretic Text version of Isaiah 9:6 was written in the **past tense**, not future tense as commonly translated. This implies the event had already occurred, which aligns with the historical fulfillment in King Hezekiah's reign, although he admits that often prophecies are written in past tense to describe future events.
 
@@ -153,7 +153,7 @@ Those who say the Father is the Son, are [Modalists](https://son.ofgod.info/moda
 
 Those who claim that we need to **understand Isaiah in the light of a "mystery" (special pleading)** need to find different words to describe this philosophy. In Hebrew, Greek, English, or any other human language, **a father cannot be his own son**. If Isaiah intended to communicate the philosophy of Trinitarians, he should have used different words to describe the relationship between the Father or the Son.
 
-The incarnation and [the doctrine of two natures](https://son.ofgod.info/dual-nature) also do not resolve this paradox. The Council of Chalcedon never called the Son's divine nature "the Father".
+The incarnation and [the doctrine of two natures](https://son.ofgod.info/divine/) also do not resolve this paradox. The Council of Chalcedon never called the Son's divine nature "the Father".
 
 Trinitarians usually answer that **Everlasting Father** is a functional or royal title, not a statement that Jesus is the Father-person. On this reading, it describes the child as a fatherly ruler, protector, or the source and founder of the coming age. Isaiah uses “father” in a governmental setting:
 

@@ -84,10 +84,10 @@ The Peshitta manuscript's textual variation is read:
 
 > you have extolled **your word above every name**!
 
-This means it is not God's word that competes with God's name, but instead God's [command (word)](https://son.info/titles/word) supercede every [authority (name)](https://word.info/terms/name).
+This means it is not God's word that competes with God's name, but instead God's [command (word)](https://www.merriam-webster.com/dictionary/word) supercede every [authority (name)](https://www.britannica.com/topic/Tetragrammaton).
 
 Both these manuscripts, from different sources, testify that God is above every thing.
 
 ## Conclusion
 
-We should not read later developed philosophies back into ancient texts. The "word" of Psalm 138:2 is not a [Trinitarian person](https://son.ofgod.info/trinity), but rather God's "saying" (YLT), "promise" (NAB), "decree" (NIV) which is magnified above every [authority (name)](https://word.info/terms/name).
+We should not read later developed philosophies back into ancient texts. The "word" of Psalm 138:2 is not a [Trinitarian person](https://son.ofgod.info/trinity), but rather God's "saying" (YLT), "promise" (NAB), "decree" (NIV) which is magnified above every [authority (name)](https://www.britannica.com/topic/Tetragrammaton).

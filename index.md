@@ -29,7 +29,7 @@ This category focuses on prophecies that foretold the Messiah would be **God Alm
 
 These prophecies originally warned ancient audiences or provided hope during troubled times, but for modern readers they serve as **scientific evidence** of Scripture's divine inspiration. When prophecies about historical nations, cities, and events came true exactly as foretold—often against all odds—they validate the supernatural origin of the biblical text.
 
-### [End Times Prophecies](end-times.md)
+### [End Times Prophecies](future.md)
 
 These prophecies concern **future events** at the end of history, often called the "Last Days," the "Second Coming of Jesus," or the "Final Judgment." They reveal God's ultimate plan for humanity and creation, providing hope and warning in equal measure. While unfulfilled, they demonstrate what God has promised will come to pass.
 

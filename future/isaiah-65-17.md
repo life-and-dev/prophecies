@@ -61,7 +61,7 @@ Isaiah is the only Old Testament book to explicitly promise a cosmic renewal of 
 > 
 > But this is the one to whom I will look:
 > 
-> he who is [humble](https://eternal.family.net.za/life/humility) and contrite in spirit and trembles at [My word](https://son.ofgod.info/word).
+> he who is [humble](https://eternal.family.net.za/life/humility) and contrite in spirit and trembles at [My word](https://son.ofgod.info/titles/word).
 > 
 > — Isaiah 65:16-66:2 (ESV)
 

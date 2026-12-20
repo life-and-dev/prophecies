@@ -44,13 +44,13 @@ Many Trinitarian understand John's application to identify Jesus with the one pi
 
 John's Greek says *eis hon exekentēsan*, “towards the one whom they pierced.” This quotation identifies the pierced person with Jesus in John's account. They understand that it is a paraphrase or third-person wording.
 
-Even if proven that God the Father was not pierced, Trinitarians distinguish the Father from the Son and understand the Son to have become human. On this view, Jesus suffered in [his human nature, while remaining divine](https://son.ofgod.info/dual-nature).
+Even if proven that God the Father was not pierced, Trinitarians distinguish the Father from the Son and understand the Son to have become human. On this view, Jesus suffered in [his human nature, while remaining divine](https://son.ofgod.info/divine/).
 
 A non-Trinitarian response is that John's identification of Jesus as the pierced person does not explicitly identify Jesus as the divine speaker in Zechariah. The shift from “me” to “him” permits a distinction between God the Father and the person mourned.
 
 ### Jewish Interpretations
 
-Jewish interpretations are not uniform. The [1917 Jewish Publication Society translation](https://mechon-mamre.org/e/pt/pt2312.htm) reads “look unto Me because they have thrust him through,” distinguishing the one addressed from the one pierced. The [revised JPS translation](https://www.sefaria.org/Zechariah.12.10) can also be consulted for its rendering. The Hebrew construction is disputed, so the 1917 translation is an interpretation rather than a different Hebrew manuscript reading.
+Jewish interpretations are not uniform. The [1917 Jewish Publication Society translation](https://www.sefaria.org/Zechariah.12) reads “look unto Me because they have thrust him through,” distinguishing the one addressed from the one pierced. The [revised JPS translation](https://www.sefaria.org/Zechariah.12.10) can also be consulted for its rendering. The Hebrew construction is disputed, so the 1917 translation is an interpretation rather than a different Hebrew manuscript reading.
 
 Zechariah 12 describes a future war where nations attack Jerusalem, but God defends the city and defeats the attackers (Zechariah 12:1-9). In this context, "they will look on me/him whom they have pierced" likely refers to casualties during this warfare which could be either:
 
@@ -66,7 +66,7 @@ Some Jewish tradition does connect the passage to a Messiah. [Sukkah 52a](https:
 
 ### Textual Evidence
 
-The Leningrad Hebrew text reads אלי (*elai*), “to me,” followed by the clause אשר דקרו (*asher daqaru*), concerning piercing, and then mourning “for him.” The relationship between “me” and the piercing clause is disputed. The [1917 JPS](https://mechon-mamre.org/e/pt/pt2312.htm) renders the clause “because they have thrust him through,” while the ESV above reads “me whom they have pierced.” Neither translation removes the Hebrew shift to mourning for “him.”
+The Leningrad Hebrew text reads אלי (*elai*), “to me,” followed by the clause אשר דקרו (*asher daqaru*), concerning piercing, and then mourning “for him.” The relationship between “me” and the piercing clause is disputed. The [1917 JPS](https://www.sefaria.org/Zechariah.12) renders the clause “because they have thrust him through,” while the ESV above reads “me whom they have pierced.” Neither translation removes the Hebrew shift to mourning for “him.”
 
 The [Dead Sea Scrolls transcription of Zechariah 12](https://dssenglishbible.com/zechariah%2012.htm) reconstructs the words corresponding to “look to me” in 4Q80. The damaged manuscript does not preserve them as evidence for that reading. No particular Hebrew witness reading אליו (*elav*, “to him”) is established here.
 
